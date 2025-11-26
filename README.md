@@ -125,7 +125,7 @@ The result is a smooth, fast-paced 2D block matching puzzle game featuring:
 
   OR
 
-  You can use APK Version from the documents above.
+  You can use APK Version from the releases page.
 
 ⸻
 
