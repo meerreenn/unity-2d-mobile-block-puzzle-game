@@ -9,13 +9,13 @@ Built entirely in 1 day with the help of AI.
 This project demonstrates how someone with zero prior Unity or C# experience can build a complete mobile puzzle game in one single day using AI-assisted development.
 
 The result is a smooth, fast-paced 2D block matching puzzle game featuring:
-	•	🧱 5×7 adaptive grid
-	•	💥 Rockets & Bomb power-ups
-	•	⏱ Countdown timer + time bonuses
-	•	💯 Score & High Score system
-	•	📱 Mobile-friendly controls
-	•	🎨 Clean and colorful UI
-	•	🧠 Fully coded with C# (no visual scripting)
+- 🧱 5×7 adaptive grid
+- 💥 Rockets & Bomb power-ups
+- ⏱ Countdown timer + time bonuses
+- 💯 Score & High Score system
+- 📱 Mobile-friendly controls
+- 🎨 Clean and colorful UI
+- 🧠 Fully coded with C# (no visual scripting)
 
 ⸻
 
